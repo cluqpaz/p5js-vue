@@ -31,7 +31,7 @@ import { links } from '../router';
                     <RouterLink 
                         :to="`${link.to}`" 
                         class="hover:underline [&.router-link-exact-active]:hover:no-underline" 
-                        active-class="font-semibold text-blue-600 ml-4 transition-all"
+                        active-class="font-bold text-blue-600 ml-4 transition-all"
                     >
                     {{ link.name }}
                     </RouterLink>

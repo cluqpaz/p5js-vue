@@ -12,6 +12,7 @@ const { continens } = useP5((p: p5) => {
 
   }
 
+  
   p.draw = () => {
     p.background(170, 220, 250)
     
