@@ -2,10 +2,10 @@
 import { ref } from 'vue';
 import { links } from '../router';
 
-const esVisible = ref('fixed hidden')
+const esVisible = ref('hidden')
 const hacerVisible = () => {
- if (esVisible.value==='fixed hidden') {esVisible.value='flex'}
- else {esVisible.value='fixed hidden'} 
+ if (esVisible.value==='hidden') {esVisible.value='flex fixed z-10'}
+ else {esVisible.value='hidden'} 
 }
 </script>
 
@@ -29,14 +29,14 @@ const hacerVisible = () => {
         </div>
     </nav>
 
-    <aside :class="`${esVisible} lg:flex flex-col h-full w-56 top-0 left-0 pt-14 shrink-0`">
+    <aside :class="`${esVisible} lg:fixed lg:flex flex-col h-auto lg:h-full w-56 top-0 left-0 pt-14 shrink-0 transition-all`">
         <div class="flex flex-1 flex-col min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
             <ul class="space-y-2 pb-2 pl-4">
                 <li v-for="link in links" :key="link.to">
                     <RouterLink 
                         :to="`${link.to}`" 
                         class="hover:underline [&.router-link-exact-active]:hover:no-underline" 
-                        active-class="font-bold text-blue-600 ml-4 transition-all"
+                        active-class="font-bold text-blue-600 ml-4"
                     >
                     {{ link.name }}
                     </RouterLink>
