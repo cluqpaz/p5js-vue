@@ -2,7 +2,11 @@
 import { ref } from 'vue';
 import { links } from '../router';
 
-
+const esVisible = ref('fixed hidden')
+const hacerVisible = () => {
+ if (esVisible.value==='fixed hidden') {esVisible.value='flex'}
+ else {esVisible.value='fixed hidden'} 
+}
 </script>
 
 <template>
@@ -11,7 +15,7 @@ import { links } from '../router';
         <div class="px-5 py-2">
 
             <div class="flex items-center justify-between">
-                <span class="text-xl font-bold flex items-center">
+                <span class="text-xl font-bold flex items-center cursor-pointer" @click="hacerVisible">
                     P5js
                 </span>
 
@@ -25,7 +29,7 @@ import { links } from '../router';
         </div>
     </nav>
 
-    <aside class="fixed hidden lg:flex flex-col h-full w-56 top-0 left-0 pt-14 shrink-0">
+    <aside :class="`${esVisible} lg:flex flex-col h-full w-56 top-0 left-0 pt-14 shrink-0`">
         <div class="flex flex-1 flex-col min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
             <ul class="space-y-2 pb-2 pl-4">
                 <li v-for="link in links" :key="link.to">
