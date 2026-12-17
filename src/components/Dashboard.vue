@@ -15,7 +15,7 @@ const hacerVisible = () => {
         <div class="px-5 py-2">
 
             <div class="flex items-center justify-between">
-                <span class="text-xl font-bold flex items-center cursor-pointer" @click="hacerVisible">
+                <span class="text-xl font-bold flex items-center cursor-pointer lg:cursor-default" @click="hacerVisible">
                     P5js
                 </span>
 
@@ -36,7 +36,7 @@ const hacerVisible = () => {
                     <RouterLink 
                         :to="`${link.to}`" 
                         class="hover:underline [&.router-link-exact-active]:hover:no-underline" 
-                        active-class="font-bold text-blue-600 ml-4"
+                        active-class="font-bold text-blue-600 ml-4 transition-all"
                     >
                     {{ link.name }}
                     </RouterLink>

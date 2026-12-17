@@ -8,6 +8,10 @@ import Ejemplo4 from "../components/Ejemplo4.vue";
 import Ejemplo5 from "../components/Ejemplo5.vue";
 import Ejemplo6 from "../components/Ejemplo6.vue";
 import Ejemplo7 from "../components/Ejemplo7.vue";
+import Ejemplo8 from "../components/Ejemplo8.vue";
+import Ejemplo9 from "../components/Ejemplo9.vue";
+import Ejemplo10 from "../components/Ejemplo10.vue";
+import Ejemplo11 from "../components/Ejemplo11.vue";
 
 export const links = [
     { name: 'Plantilla base', to: "plantilla", component: PlantillaBase},
@@ -17,7 +21,11 @@ export const links = [
     { name: 'Ejemplo4', to: "ejemplo-4", component: Ejemplo4},
     { name: 'Ejemplo5', to: "ejemplo-5", component: Ejemplo5},
     { name: 'Ejemplo6', to: "ejemplo-6", component: Ejemplo6},
-    { name: 'Ejemplo7', to: "ejemplo-7", component: Ejemplo7}
+    { name: 'Ejemplo7', to: "ejemplo-7", component: Ejemplo7},
+    { name: 'Ejemplo8', to: "ejemplo-8", component: Ejemplo8},
+    { name: 'Ejemplo9', to: "ejemplo-9", component: Ejemplo9},
+    { name: 'Ejemplo10', to: "ejemplo-10", component: Ejemplo10},
+    { name: 'Ejemplo11', to: "ejemplo-11", component: Ejemplo11}
 ]
 
 export const router = createRouter({
