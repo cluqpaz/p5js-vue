@@ -31,9 +31,9 @@ const { continens } = useP5((p: p5) => {
 
     posPalabra += 9*sentido
 
-    if (posPalabra > 800) {  
+    if (posPalabra > 800-p.int(p.textWidth(mensaje[palabra]))) {  
       palabra++
-      posPalabra = 800-p.textWidth(mensaje[palabra])
+      posPalabra = 800-p.int(p.textWidth(mensaje[palabra]))
       sentido=-1
     }
     if (posPalabra <0 && palabra<12 ) {  

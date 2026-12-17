@@ -26,7 +26,7 @@ const { continens } = useP5((p: p5) => {
 
     fondo = r>100 ? 100 : 0
 
-    if (contador % 2 === 0 ) {
+    if (contador % 2 === 0 ) { //SI EL CONTADOR ES PAR, O SEA QUE EL RESTO AL DIVIDIRLO ENTRE 2 ES 0
       r = p.dist(p.width/2, p.height/2, p.mouseX, p.mouseY)
 
       p.fill(255,0,0)
